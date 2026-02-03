@@ -1,0 +1,2 @@
+* Using the program in the shell instead of IDE.
+* Testing calling a function as input

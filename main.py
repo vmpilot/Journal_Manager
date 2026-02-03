@@ -14,19 +14,17 @@ def main():
         choice = input("Choose an option (1-4): ")
         
         if choice == '1':
-            entry = input("Enter your journal entry: ")
-            write_entry(FILE_NAME, entry)
+            write_entry(FILE_NAME)
         elif choice == '2':
             entries = read_entries(FILE_NAME)
             print("\nJournal Entries:")
             for entry in entries:
                 print(entry)
         elif choice == '3':
-            keyword = input("Enter keyword to search: ")
-            results = search_entries(FILE_NAME, keyword)
+            results = search_entries(FILE_NAME)
             print("\nSearch Results:")
-            for result in results:
-                print(result)
+            for entry in results:
+                print(entry)
         elif choice == '4':
             print("Exiting Journal Manager.")
             break
